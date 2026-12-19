@@ -70,6 +70,6 @@ Python (charts and mockups), VS Code, GitHub
 - Keep one friendly voice across the whole app.
 
 ## Author
-Your Name Here
+K.Kiranmayee
 B.Tech CSE, 3rd Year
 UI/UX Design Internship
