@@ -1,0 +1,21 @@
+id,screen,element_type,before,after,main_principle,words_before,words_after
+1,Cart,Button,Proceed,Go to checkout,Be clear,1,3
+2,Checkout,Button,Submit,Place order,Use action words,1,2
+3,Order confirmed,Button,OK,Track my order,Say what to do next,1,3
+4,Remove item,Button,Yes / No,Remove item / Keep item,Be clear,3,5
+5,Home,Link,Click here,See today's offers,Be clear,2,3
+6,Any screen,Error,Error 500: Request failed.,Something went wrong on our side. Please try again in a moment.,Don't blame the user,4,12
+7,Sign up,Error,Invalid input.,Please enter a 10-digit mobile number.,Say what to do next,2,6
+8,Payment,Error,Payment declined.,Your payment didn't go through. Check your card details or try another payment method.,Say what to do next,2,14
+9,Any screen,Error,No internet connection detected. Operation aborted.,You're offline. Check your connection and try again.,Sound human,6,8
+10,Address,Error,Address not serviceable.,We don't deliver to this address yet. Try another address.,Sound human,3,10
+11,Cart,Empty state,No items.,Your cart is empty. Hungry? Let's find something tasty.,Sound human,2,9
+12,Orders,Empty state,No orders found.,No orders yet. Your first one is just a few taps away.,Sound human,3,12
+13,Search,Empty state,0 results.,We couldn't find that. Try a different dish or restaurant name.,Say what to do next,2,11
+14,Tracking,Notification,Order #4821 status updated: OUT_FOR_DELIVERY,Your order is on its way! Arriving in about 15 minutes.,Sound human,5,11
+15,Feedback,Notification,Rate your experience now.,How was your meal? Tell us in 10 seconds.,Sound human,4,9
+16,Sign up,Confirmation,Account created successfully.,You're all set! Let's find your first meal.,Sound human,3,8
+17,Location,Permission,Enable location permission to proceed.,Allow location so we can show restaurants near you.,Be clear,5,9
+18,Order confirmed,Confirmation,Order placed.,Order confirmed! The restaurant is getting started.,Sound human,2,7
+19,Home,Loading,Loading...,Finding restaurants near you...,Be clear,1,4
+20,Profile,Dialog,Are you sure you want to logout?,Log out of QuickBite? You can log back in anytime.,Don't blame the user,7,10
