@@ -73,4 +73,7 @@ Python (charts and mockups), VS Code, GitHub
 K.Kiranmayee
 B.Tech CSE, 3rd Year
 UI/UX Design Internship
-Intern ID-CIS1303
+Intern ID - CIS1303
+No.of weeks - 4 weeks (14 Dec 2026 to 11 Jan 2027)
+Project name - UI copywriting lab
+Peoject scope - Rewrite the text inside a concept food delivery app (QuickBite) to be clearer and friendlier. The scope covers 20 before and after rewrites of buttons, errors, empty screens and notifications, a voice and tone guide, before and after screens, a presentation and a final report.
